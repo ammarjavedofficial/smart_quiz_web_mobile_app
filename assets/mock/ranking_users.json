@@ -1,0 +1,12 @@
+[
+  { "rank": 1, "username": "Ali", "imageUrl": "https://i.pravatar.cc/200?img=1" },
+  { "rank": 2, "username": "Sara", "imageUrl": "https://i.pravatar.cc/200?img=2" },
+  { "rank": 3, "username": "Ahmed", "imageUrl": "https://i.pravatar.cc/200?img=3" },
+  { "rank": 4, "username": "Zain", "imageUrl": "https://i.pravatar.cc/200?img=4" },
+  { "rank": 5, "username": "Hina", "imageUrl": "https://i.pravatar.cc/200?img=5" },
+  { "rank": 6, "username": "Usman", "imageUrl": "https://i.pravatar.cc/200?img=6" },
+  { "rank": 7, "username": "Test User", "imageUrl": "https://i.pravatar.cc/200?img=12" },
+  { "rank": 8, "username": "Ayesha", "imageUrl": "https://i.pravatar.cc/200?img=8" },
+  { "rank": 9, "username": "Bilal", "imageUrl": "https://i.pravatar.cc/200?img=9" },
+  { "rank": 10, "username": "Noor", "imageUrl": "https://i.pravatar.cc/200?img=10" }
+]
